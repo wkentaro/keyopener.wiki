@@ -1,5 +1,6 @@
 Reference
 ---
+* Logic converter: http://akizukidenshi.com/catalog/g/gM-04522
 * Sensor parts: http://akizukidenshi.com/catalog/g/gM-02471/
 * Program: http://n.mtng.org/iArduino/ja/sample27.html
 * Examples:
