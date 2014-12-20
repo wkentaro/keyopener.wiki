@@ -12,13 +12,16 @@ Sensor
     * Shop: http://akizukidenshi.com/catalog/g/gM-02471/
     * Reference:
         1. http://n.mtng.org/iArduino/ja/sample27.html
+* 圧力センサー
+    * Shop: http://akizukidenshi.com/catalog/g/gP-04158/
+    * Reference: 
         1. http://azwoo.hatenablog.com/entry/2014/01/25/154140
 
 Others
 ---
-* Battery
-   * http://akizukidenshi.com/catalog/g/gP-00312/
-* Logic converter
-   * http://akizukidenshi.com/catalog/g/gM-04522/
-* Universal board
-   * http://akizukidenshi.com/catalog/g/gP-03229/
+* 電池ケース
+   * Shop: http://akizukidenshi.com/catalog/g/gP-00312/
+* 8ビット双方向ロジックレベル変換モジュール
+   * Shop: http://akizukidenshi.com/catalog/g/gM-04522/
+* ユニバーサル基板
+   * Shop: http://akizukidenshi.com/catalog/g/gP-03229/
