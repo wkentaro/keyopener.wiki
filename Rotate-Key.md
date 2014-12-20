@@ -1,6 +1,6 @@
 Actuator
 ---
-* Servo
+* GWSサーボ
     * Shop: http://akizukidenshi.com/catalog/g/gM-01793/
     * Reference:
         1. http://ts628-nxtlego.blogspot.jp/2014/08/raspberrypi.html
