@@ -1,3 +1,8 @@
+GPIO Pinout
+---
+* http://pi.gadgetoid.com/pinout/pin18_gpio24
+
+
 GPIO Tutorials
 ---
 * http://openmicros.org/index.php/articles/94-ciseco-product-documentation/raspberry-pi/217-getting-started-with-raspberry-pi-gpio-and-python
