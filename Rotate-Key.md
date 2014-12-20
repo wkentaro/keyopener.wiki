@@ -12,6 +12,7 @@ Sensor
     * Shop: http://akizukidenshi.com/catalog/g/gM-02471/
     * Reference:
         1. http://n.mtng.org/iArduino/ja/sample27.html
+        1. http://azwoo.hatenablog.com/entry/2014/01/25/154140
 
 Others
 ---
