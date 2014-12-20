@@ -8,3 +8,7 @@ GPIO Tutorials
 * http://openmicros.org/index.php/articles/94-ciseco-product-documentation/raspberry-pi/217-getting-started-with-raspberry-pi-gpio-and-python
 * http://pihw.wordpress.com/2013/01/30/sometimes-it-can-be-simple/
 * http://makezine.com/projects/tutorial-raspberry-pi-gpio-pins-and-python/
+
+Character Display
+---
+* http://310web.ddo.jp/led_kairo/pic_kairo/e_1/001/index.html
