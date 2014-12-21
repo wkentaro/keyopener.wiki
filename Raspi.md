@@ -12,3 +12,5 @@ GPIO Tutorials
 Character Display
 ---
 * http://310web.ddo.jp/led_kairo/pic_kairo/e_1/001/index.html
+* http://www.raspberrypi-spy.co.uk/2012/07/16x2-lcd-module-control-using-python/
+* http://dolls.orz.hm/?p=9368
